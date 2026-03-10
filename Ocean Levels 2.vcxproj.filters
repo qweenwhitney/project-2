@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Ocean Levels 2.cpp">
+    <ClCompile Include="distancepertank.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

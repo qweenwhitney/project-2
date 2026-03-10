@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Ocean Levels 2.vcxproj" />
+  <Project Path="Ocean Levels 2.vcxproj" Id="c7335faa-d31a-44a8-a16a-978e6776ffe0" />
 </Solution>
